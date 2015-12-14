@@ -92,6 +92,8 @@ Close examination of these three examples reveal why the term _chain_ is used. I
 
 `$j3 = $e4->join($j2, array('e4id', 'e3pk'));`
 
+Some coders will find join chaining confusing or irritating but their code will be easier to understand if they do follow the rule so there is currently no plan to relax this restriction.
+
 ### Modifying data
 
 We can create, remove and modify data using the _addFilters_, _setValue_, _create_, _remove_ and _modify_ methods. Filters are used to limit the scope of a _remove_ or _modify_ operation and the data created using _create_ and _modify_ is specified using _setValue_, as in the following examples:
