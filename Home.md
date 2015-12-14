@@ -54,6 +54,24 @@ And now, when we call:
 
 We get an array containing a single record (for Peter Jones).
 
+In the above examples we have used the default operator (which is equality). We can specify one of a number of operators using constants in constraint, as follows:
+
+`$c = new constraint($column, $value, constraint::EQ);`
+
+Currently defined operators are:
+
+* constraint::EQ // equal
+
+* constraint::LT // less than
+
+* constraint::GT // greater than
+
+* constraint::LTE // less than or equal
+
+* constraint::GTE // greater than or equal
+
+* constraint::NE // not equal
+
 ### Joining
 
 As mentioned above, the entity class also allows joining with another entity. This is done using the join method. This simply states the object with which to join and an array of column pairs over which the join is done. It looks like this:
