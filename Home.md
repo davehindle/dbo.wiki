@@ -84,7 +84,7 @@ This method itself returns an entity, so we can use the other entity methods:
 
 `$e1->join($e2, array('e1id' => 'e2id'))->data();`
 
-Note that joined objects are asymmetrical such that $e1->join($e2...) does not produce the same object as $e2->join($e1...). This is to simplify the implementation and use of DBO (see _join chains_ below). You should think as the result of a join operations as an object representing the object issuing the join combined with only enough information from the object with which it has been joined to enable a join query to be constructed.
+Note that joined objects are asymmetrical such that $e1->join($e2...) does not produce the same entity as $e2->join($e1...). This is to simplify the implementation and use of DBO (see _join chains_ below). You should think as the result of a join operations as an object representing the object issuing the join combined with only enough information from the object with which it has been joined to enable a join query to be constructed.
 
 ### Join chains
 
