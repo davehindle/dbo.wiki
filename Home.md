@@ -60,17 +60,17 @@ In the above examples we have used the default operator (which is equality). We 
 
 Currently defined operators are:
 
-* constraint::EQ // equal
+* constraint::EQ (equal - the default)
 
-* constraint::LT // less than
+* constraint::LT (less than)
 
-* constraint::GT // greater than
+* constraint::GT (greater than)
 
-* constraint::LTE // less than or equal
+* constraint::LTE (less than or equal)
 
-* constraint::GTE // greater than or equal
+* constraint::GTE (greater than or equal)
 
-* constraint::NE // not equal
+* constraint::NE (not equal)
 
 ### Joining
 
