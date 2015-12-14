@@ -40,13 +40,13 @@ Our filter is constructed as follows:
 
 `$f = new filter();`
 
-`$f->add(new condition('surname', 'Jones'));`
+`$f->add(new constraint('surname', 'Jones'));`
 
 `$staff->addFilter($f);`
 
 We can of course write:
 
-`$staff->addFilter(new filter(new condition('surname', 'Jones')));`
+`$staff->addFilter(new filter(new constraint('surname', 'Jones')));`
 
 And now, when we call:
 
