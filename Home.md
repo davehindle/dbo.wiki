@@ -7,6 +7,10 @@ The purpose of the DBO project is to construct an abstraction library for php to
 
 3. Limit the number of sections of code accessing the database directly to a minimum and thereby allow protection from hackers in one place.
 
+## Class Documentation
+
+You can view the class documentation [here](http://davehindle.github.io/dbo/docs/html/index.html).
+
 ## Implementation
 The code is split over a number of library modules: one general module (dbo.php) containing the definitions of the main classes and one for each back end (mysql.php, mysqli.php, pgsql.php, etc).
 
