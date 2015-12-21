@@ -112,18 +112,21 @@ To correctly perform a multi-table join, break down your join into a _chain_ and
 
 In dbo we write the links so they read in the reverse order:
 
-`$j1 = $e2->join($e1, ..)`
+`$j1 = $e2->join($e1, ..);`
 
-`$j2 = $e3->join($j1, ..)`
+`$j2 = $e3->join($j1, ..);`
 
-`$j3 = $e4->join($j2, ..)`
+`$j3 = $e4->join($j2, ..);`
 
-`$j4 = $e5->join($j3, ..)`
-
+`$j4 = $e5->join($j3, ..);`
 
 or
 
-`$j4 = $e5->join($e4->join($e3->join($e2->join($e1, ..), ..), ..), ..)`
+`$j4 = $e5->join($e4->join($e3->join($e2->join($e1, ..), ..), ..), ..);`
+
+Notice here that the join method owned by a joined entity should not be used:
+
+`$j1 = $j2->join($e1, ..); // This is not allowed` 
 
 Some coders will find join chaining confusing or irritating but their code will be easier to understand if they do follow the rule so there is currently no plan to relax this restriction.
 
