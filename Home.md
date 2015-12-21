@@ -94,19 +94,9 @@ Note that joined objects are asymmetrical such that $e1->join($e2...) does not p
 
 ### Join chains
 
-This is a very important concept. To keep the syntax and code simple, there are limits on how a multi-table join can be constructed. In basic terms, you _can_ do this:
+This is a very important concept. To keep the syntax and code simple, there are limits on how a multi-table join can be constructed.
 
-`$j1 = $e2->join($e1, array('e2fk1', 'e1pk'));`
-
-`$j2 = $e3->join($j1, array('e3pk', 'e2fk2'));`
-
-But you _cannot_ do this:
-
-`$j1 = $e1->join($e2, array('e1pk', 'e2fk1));`
-
-`$j2 = $j1->join($e3, array('e2fk2', 'e3pk));`
-
-To correctly perform a multi-table join, break down your join into a _chain_ and then create joins for each _link_ in the chain. For example, we need to join entities e1, e2 and e3. Entities e1 and e2 have attributes in common and e2 and e3 have common attributes. We can write the join chain as:
+To correctly perform a multi-table join, break down your join into a _chain_ and then create joins for each _link_ in the chain. For example, we need to join entities e1, e2, e3, e4 and e5. Entities e1 and e2 have attributes in common and e2 and e3 have common attributes, and so on. We can write the join chain as:
 
 `e1 -> e2 -> e3 -> e4 -> e5`
 
